@@ -5,36 +5,48 @@ Your event, assembled.
 Caterers, dessert tables and halls in one place, and booking any of them takes three steps: pick your date, choose your menu, send the request.
 Send this to whoever's planning the next one.
 getcembly.com (link in bio)
+#EventPlanning #KosherCatering
+
 
 ## Tue Dec 22, 8:06pm ET, IG Reel: cembly-reel-siegelmans.mp4
 Dessert towers, miniatures by the box and personalized cookies with the names you choose, from Siegelman's.
 Pick your date on Cembly, choose what you want and send the request. Want a custom cookie or a bigger order? Add it to your request notes.
 For a kiddush, a sheva brachos, a bar mitzvah or an office event. Send this to whoever's handling dessert.
 getcembly.com (link in bio)
+#KosherDesserts #EventPlanning
+
 
 ## Wed Dec 23, 7:44pm ET, IG Reel: cembly-reel-bnosyaakov.mp4
 Night event or a full Shabbos? Bnos Yaakov Simcha Hall is on Cembly. Bring the caterer of your choice with a KCL hechsher.
 Check the open dates, pick yours and send the request in a few taps.
 Sheva brachos, bar mitzvah, l'chaim, birthday. Send this to whoever's looking for a hall.
 getcembly.com (link in bio)
+#EventVenue #EventPlanning
+
 
 ## Thu Dec 24, 8:19pm ET, IG Reel: cembly-reel-ballroom.mp4
 From ballroom to dessert.
 Halls, music, catering, décor and desserts, and you can book every one of them on Cembly: pick your date, choose your menu, send the request.
 Send this to whoever's planning next.
 getcembly.com (link in bio)
+#EventPlanning #Cembly
+
 
 ## Fri Dec 25, 10:41am ET, IG Reel: cembly-reel-sweets.mp4
 The fun part of the menu, booked.
 Dessert tables, sweets and the extras everyone remembers, booked the same simple way as everything else on Cembly.
 Send this to whoever's got the dessert table this time.
 getcembly.com (link in bio)
+#DessertTable #EventPlanning
+
 
 ## Sun Dec 27, 8:09pm ET, IG Reel: cembly-reel-pinestreet.mp4
 A kiddush for 200? Bais Medrash of Pine Street has a shul on premises, a Sefer Torah, mechitzos, a mic and built-in speakers, and cleaning is included.
 For a bris, a kiddush, a pidyon haben, a bar mitzvah or sheva brachos. Pick your date on Cembly and send the request.
 Send this to whoever's making the next kiddush.
 getcembly.com (link in bio)
+#Kiddush #EventPlanning
+
 
 ## Tue Dec 22, 8:53am ET, LinkedIn (text only, story style)
 Picture a caterer on a Sunday night.
